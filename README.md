@@ -25,20 +25,21 @@ The Digital Frontier is a bilingual editorial technology media project for Indon
 
 ## Quick start
 
-Requires Python 3.10+.
+Requires Python 3.10+ (zero third-party runtime dependencies).
 
 ```bash
 python -m production_engine.cli backlog
 python -m production_engine.cli discover --days 7
+python -m unittest discover -s tests -v
 ```
 
-For AI-assisted package generation, copy `production_engine/config/.env.example` to `.env`, set `OPENAI_API_KEY`, and run:
+For AI-assisted 3-stage package generation (Research Brief -> Bilingual Scripts -> Storyboard & Platform Packaging), copy `production_engine/config/.env.example` to `.env`, set `OPENAI_API_KEY`, and run:
 
 ```bash
 python -m production_engine.cli produce --idea 01_ai-agents
 ```
 
-The CLI uses an OpenAI-compatible Chat Completions endpoint. You can configure `OPENAI_BASE_URL`, `OPENAI_MODEL`, and `OPENAI_TIMEOUT_SECONDS`. Never commit API credentials.
+The CLI uses an OpenAI-compatible HTTPS Chat Completions endpoint (`OPENAI_BASE_URL`, `OPENAI_MODEL`, `OPENAI_TIMEOUT_SECONDS`). Non-default API hosts require `ALLOW_CUSTOM_OPENAI_BASE_URL=1`. On Windows, virtual environments created with MSYS2/MinGW Python place the interpreter at `.venv\bin\python.exe` rather than `.venv\Scripts\python.exe`. Never commit API credentials.
 
 ## Repository guide
 

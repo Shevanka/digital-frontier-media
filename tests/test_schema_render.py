@@ -117,6 +117,59 @@ class SchemaTests(unittest.TestCase):
             )
         )
 
+    def test_youtube_shorts_title_limit_and_required(self):
+        ok = good_package()
+        ok["platform_variants"]["id"]["youtube_shorts"]["title"] = "a" * 100
+        ok["platform_variants"]["en"]["tiktok"]["title"] = "b" * 150
+        self.assertEqual(engine.validate_package(ok), [])
+
+        too_long = good_package()
+        too_long["platform_variants"]["en"]["youtube_shorts"]["title"] = "a" * 101
+        errors = engine.validate_package(too_long)
+        self.assertTrue(
+            any("en/youtube_shorts title exceeds 100 characters" in e for e in errors),
+            errors,
+        )
+
+        for bad_title in ("", "   ", "\t\n"):
+            missing = good_package()
+            missing["platform_variants"]["id"]["youtube_shorts"]["title"] = bad_title
+            errors = engine.validate_package(missing)
+            self.assertTrue(
+                any("Missing title: id/youtube_shorts" in e for e in errors),
+                (bad_title, errors),
+            )
+
+    def test_carousel_slide_legibility_and_overlay_limits(self):
+        ok = good_package()
+        ok["languages"]["id"]["carousel"]["slides"][0].update(
+            headline="h" * engine.MAX_SLIDE_HEADLINE,
+            body=" ".join(["word"] * engine.MAX_SLIDE_BODY_WORDS),
+        )
+        ok["storyboard"][0]["overlay"] = "o" * engine.MAX_OVERLAY
+        ok["derivative_ideas"] = ["Follow-up 1"]
+        ok["production_notes"] = ["Check source dates"]
+        self.assertEqual(engine.validate_package(ok), [])
+
+        cases = {
+            "slide headline chars": lambda d: d["languages"]["id"]["carousel"]["slides"][0].update(
+                headline="h" * (engine.MAX_SLIDE_HEADLINE + 1)
+            ),
+            "slide body chars": lambda d: d["languages"]["en"]["carousel"]["slides"][0].update(
+                body="b" * (engine.MAX_SLIDE_BODY + 1)
+            ),
+            "slide body words": lambda d: d["languages"]["id"]["carousel"]["slides"][0].update(
+                body=" ".join(["w"] * (engine.MAX_SLIDE_BODY_WORDS + 1))
+            ),
+            "storyboard overlay": lambda d: d["storyboard"][0].update(
+                overlay="o" * (engine.MAX_OVERLAY + 1)
+            ),
+        }
+        for name, mutate in cases.items():
+            data = good_package()
+            mutate(data)
+            self.assertTrue(engine.validate_package(data), name)
+
     def test_prune_drops_unknown_keys_languages_and_platforms(self):
         data = good_package()
         data["evil"] = 1

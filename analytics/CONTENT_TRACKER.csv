@@ -5,3 +5,57 @@ date,topic_id,topic_title,pillar,format,language,platform,url,views,avg_watch_ti
 2026-11-05,01_ai-agents,AI Agents Are Changing Workflows,AI,short_video,en,tiktok,,,,,0,0,0,approved_ready_to_record
 2026-11-05,01_ai-agents,AI Agents Are Changing Workflows,AI,short_video,en,instagram_reels,,,,,0,0,0,approved_ready_to_record
 2026-11-05,01_ai-agents,AI Agents Are Changing Workflows,AI,short_video,en,youtube_shorts,,,,,0,0,0,approved_ready_to_record
+2026-12-07,02_hidden_risks-of-ai-agents,The Hidden Risks of AI Agents,AI / Cybersecurity,short_video,id,tiktok,,,,,0,0,0,approved_ready_to_record
+2026-12-07,02_hidden_risks-of-ai-agents,The Hidden Risks of AI Agents,AI / Cybersecurity,short_video,id,instagram_reels,,,,,0,0,0,approved_ready_to_record
+2026-12-07,02_hidden_risks-of-ai-agents,The Hidden Risks of AI Agents,AI / Cybersecurity,short_video,id,youtube_shorts,,,,,0,0,0,approved_ready_to_record
+2026-12-07,02_hidden_risks-of-ai-agents,The Hidden Risks of AI Agents,AI / Cybersecurity,short_video,en,tiktok,,,,,0,0,0,approved_ready_to_record
+2026-12-07,02_hidden_risks-of-ai-agents,The Hidden Risks of AI Agents,AI / Cybersecurity,short_video,en,instagram_reels,,,,,0,0,0,approved_ready_to_record
+2026-12-07,02_hidden_risks-of-ai-agents,The Hidden Risks of AI Agents,AI / Cybersecurity,short_video,en,youtube_shorts,,,,,0,0,0,approved_ready_to_record
+2026-12-07,03_ai-hallucination,AI Hallucinations: When Models Make Things Up,AI,short_video,id,tiktok,,,,,0,0,0,approved_ready_to_record
+2026-12-07,03_ai-hallucination,AI Hallucinations: When Models Make Things Up,AI,short_video,id,instagram_reels,,,,,0,0,0,approved_ready_to_record
+2026-12-07,03_ai-hallucination,AI Hallucinations: When Models Make Things Up,AI,short_video,id,youtube_shorts,,,,,0,0,0,approved_ready_to_record
+2026-12-07,03_ai-hallucination,AI Hallucinations: When Models Make Things Up,AI,short_video,en,tiktok,,,,,0,0,0,approved_ready_to_record
+2026-12-07,03_ai-hallucination,AI Hallucinations: When Models Make Things Up,AI,short_video,en,instagram_reels,,,,,0,0,0,approved_ready_to_record
+2026-12-07,03_ai-hallucination,AI Hallucinations: When Models Make Things Up,AI,short_video,en,youtube_shorts,,,,,0,0,0,approved_ready_to_record
+2026-12-07,04_bola-api-authorization,One API Authorization Bug Can Expose Other Users' Data,Cybersecurity,short_video,id,tiktok,,,,,0,0,0,approved_ready_to_record
+2026-12-07,04_bola-api-authorization,One API Authorization Bug Can Expose Other Users' Data,Cybersecurity,short_video,id,instagram_reels,,,,,0,0,0,approved_ready_to_record
+2026-12-07,04_bola-api-authorization,One API Authorization Bug Can Expose Other Users' Data,Cybersecurity,short_video,id,youtube_shorts,,,,,0,0,0,approved_ready_to_record
+2026-12-07,04_bola-api-authorization,One API Authorization Bug Can Expose Other Users' Data,Cybersecurity,short_video,en,tiktok,,,,,0,0,0,approved_ready_to_record
+2026-12-07,04_bola-api-authorization,One API Authorization Bug Can Expose Other Users' Data,Cybersecurity,short_video,en,instagram_reels,,,,,0,0,0,approved_ready_to_record
+2026-12-07,04_bola-api-authorization,One API Authorization Bug Can Expose Other Users' Data,Cybersecurity,short_video,en,youtube_shorts,,,,,0,0,0,approved_ready_to_record
+2026-12-07,05_prompt-injection,Prompt Injection Explained,AI / Cybersecurity,short_video,id,tiktok,,,,,0,0,0,approved_ready_to_record
+2026-12-07,05_prompt-injection,Prompt Injection Explained,AI / Cybersecurity,short_video,id,instagram_reels,,,,,0,0,0,approved_ready_to_record
+2026-12-07,05_prompt-injection,Prompt Injection Explained,AI / Cybersecurity,short_video,id,youtube_shorts,,,,,0,0,0,approved_ready_to_record
+2026-12-07,05_prompt-injection,Prompt Injection Explained,AI / Cybersecurity,short_video,en,tiktok,,,,,0,0,0,approved_ready_to_record
+2026-12-07,05_prompt-injection,Prompt Injection Explained,AI / Cybersecurity,short_video,en,instagram_reels,,,,,0,0,0,approved_ready_to_record
+2026-12-07,05_prompt-injection,Prompt Injection Explained,AI / Cybersecurity,short_video,en,youtube_shorts,,,,,0,0,0,approved_ready_to_record
+2026-12-07,06_why-gpus-power-modern-computing,Why GPUs Became the Engine of Modern Computing,Technology & Innovation,short_video,id,tiktok,,,,,0,0,0,draft_pending_review
+2026-12-07,06_why-gpus-power-modern-computing,Why GPUs Became the Engine of Modern Computing,Technology & Innovation,short_video,id,instagram_reels,,,,,0,0,0,draft_pending_review
+2026-12-07,06_why-gpus-power-modern-computing,Why GPUs Became the Engine of Modern Computing,Technology & Innovation,short_video,id,youtube_shorts,,,,,0,0,0,draft_pending_review
+2026-12-07,06_why-gpus-power-modern-computing,Why GPUs Became the Engine of Modern Computing,Technology & Innovation,short_video,en,tiktok,,,,,0,0,0,draft_pending_review
+2026-12-07,06_why-gpus-power-modern-computing,Why GPUs Became the Engine of Modern Computing,Technology & Innovation,short_video,en,instagram_reels,,,,,0,0,0,draft_pending_review
+2026-12-07,06_why-gpus-power-modern-computing,Why GPUs Became the Engine of Modern Computing,Technology & Innovation,short_video,en,youtube_shorts,,,,,0,0,0,draft_pending_review
+2026-12-07,07_passkeys-phishing-resistant-login,Passkeys Explained: Why Phishing-Resistant Login Matters,Cybersecurity,short_video,id,tiktok,,,,,0,0,0,draft_pending_review
+2026-12-07,07_passkeys-phishing-resistant-login,Passkeys Explained: Why Phishing-Resistant Login Matters,Cybersecurity,short_video,id,instagram_reels,,,,,0,0,0,draft_pending_review
+2026-12-07,07_passkeys-phishing-resistant-login,Passkeys Explained: Why Phishing-Resistant Login Matters,Cybersecurity,short_video,id,youtube_shorts,,,,,0,0,0,draft_pending_review
+2026-12-07,07_passkeys-phishing-resistant-login,Passkeys Explained: Why Phishing-Resistant Login Matters,Cybersecurity,short_video,en,tiktok,,,,,0,0,0,draft_pending_review
+2026-12-07,07_passkeys-phishing-resistant-login,Passkeys Explained: Why Phishing-Resistant Login Matters,Cybersecurity,short_video,en,instagram_reels,,,,,0,0,0,draft_pending_review
+2026-12-07,07_passkeys-phishing-resistant-login,Passkeys Explained: Why Phishing-Resistant Login Matters,Cybersecurity,short_video,en,youtube_shorts,,,,,0,0,0,draft_pending_review
+2026-12-07,08_algorithmic-feeds-and-virality,How Algorithmic Feeds Shape What Goes Viral Online,Tech News & Internet Culture,short_video,id,tiktok,,,,,0,0,0,draft_pending_review
+2026-12-07,08_algorithmic-feeds-and-virality,How Algorithmic Feeds Shape What Goes Viral Online,Tech News & Internet Culture,short_video,id,instagram_reels,,,,,0,0,0,draft_pending_review
+2026-12-07,08_algorithmic-feeds-and-virality,How Algorithmic Feeds Shape What Goes Viral Online,Tech News & Internet Culture,short_video,id,youtube_shorts,,,,,0,0,0,draft_pending_review
+2026-12-07,08_algorithmic-feeds-and-virality,How Algorithmic Feeds Shape What Goes Viral Online,Tech News & Internet Culture,short_video,en,tiktok,,,,,0,0,0,draft_pending_review
+2026-12-07,08_algorithmic-feeds-and-virality,How Algorithmic Feeds Shape What Goes Viral Online,Tech News & Internet Culture,short_video,en,instagram_reels,,,,,0,0,0,draft_pending_review
+2026-12-07,08_algorithmic-feeds-and-virality,How Algorithmic Feeds Shape What Goes Viral Online,Tech News & Internet Culture,short_video,en,youtube_shorts,,,,,0,0,0,draft_pending_review
+2026-12-07,09_ai-and-entry-level-work,How AI Automation Reshapes Entry-Level Tech and Knowledge Work,Future & Digital Society,short_video,id,tiktok,,,,,0,0,0,draft_pending_review
+2026-12-07,09_ai-and-entry-level-work,How AI Automation Reshapes Entry-Level Tech and Knowledge Work,Future & Digital Society,short_video,id,instagram_reels,,,,,0,0,0,draft_pending_review
+2026-12-07,09_ai-and-entry-level-work,How AI Automation Reshapes Entry-Level Tech and Knowledge Work,Future & Digital Society,short_video,id,youtube_shorts,,,,,0,0,0,draft_pending_review
+2026-12-07,09_ai-and-entry-level-work,How AI Automation Reshapes Entry-Level Tech and Knowledge Work,Future & Digital Society,short_video,en,tiktok,,,,,0,0,0,draft_pending_review
+2026-12-07,09_ai-and-entry-level-work,How AI Automation Reshapes Entry-Level Tech and Knowledge Work,Future & Digital Society,short_video,en,instagram_reels,,,,,0,0,0,draft_pending_review
+2026-12-07,09_ai-and-entry-level-work,How AI Automation Reshapes Entry-Level Tech and Knowledge Work,Future & Digital Society,short_video,en,youtube_shorts,,,,,0,0,0,draft_pending_review
+2026-12-07,10_rag-retrieval-augmented-generation,RAG Explained: How AI Connects to External Knowledge,AI,short_video,id,tiktok,,,,,0,0,0,draft_pending_review
+2026-12-07,10_rag-retrieval-augmented-generation,RAG Explained: How AI Connects to External Knowledge,AI,short_video,id,instagram_reels,,,,,0,0,0,draft_pending_review
+2026-12-07,10_rag-retrieval-augmented-generation,RAG Explained: How AI Connects to External Knowledge,AI,short_video,id,youtube_shorts,,,,,0,0,0,draft_pending_review
+2026-12-07,10_rag-retrieval-augmented-generation,RAG Explained: How AI Connects to External Knowledge,AI,short_video,en,tiktok,,,,,0,0,0,draft_pending_review
+2026-12-07,10_rag-retrieval-augmented-generation,RAG Explained: How AI Connects to External Knowledge,AI,short_video,en,instagram_reels,,,,,0,0,0,draft_pending_review
+2026-12-07,10_rag-retrieval-augmented-generation,RAG Explained: How AI Connects to External Knowledge,AI,short_video,en,youtube_shorts,,,,,0,0,0,draft_pending_review
