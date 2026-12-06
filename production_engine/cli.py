@@ -2,11 +2,10 @@ from __future__ import annotations
 
 import argparse
 import os
-import re
 import sys
 from pathlib import Path
 from . import __version__
-from .engine import build_messages, call_llm, enforce_source_policy, latest_trends, read_idea, render_package, validate_package
+from .engine import generate_package, latest_trends, read_idea, render_package, validate_package
 from .rss import discover
 from .safety import safe_log
 
@@ -60,12 +59,12 @@ def main(argv: list[str] | None = None) -> int:
             trends = latest_trends(args.root, args.trend_limit)
             brand = (args.root / "docs" / "BRAND_GUIDE.md").read_text(encoding="utf-8")
             policy = (args.root / "research" / "RESEARCH_AND_FACT_CHECK_POLICY.md").read_text(encoding="utf-8")
-            data = call_llm(build_messages(idea_text, trends, brand, policy))
+            data, notes = generate_package(idea_text, trends, brand, policy)
             errors = validate_package(data)
             if errors:
                 print("\n".join(safe_log(e) for e in errors), file=sys.stderr)
                 return 2
-            for note in enforce_source_policy(data, trends):
+            for note in notes:
                 print(safe_log(note), file=sys.stderr)
             out = render_package(args.root, idea_path, idea_text, data)
             print(f"Package created: {out.relative_to(args.root)}")

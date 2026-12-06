@@ -103,9 +103,49 @@ class SourcePolicyTests(unittest.TestCase):
             [{"id": "s1", "url": "https://evil.example/"}, "junk"],
             [claim(["s1"], "CONTEXT_ONLY"), "junk"],
         )
-        enforce_source_policy(data, LEADS)
+        notes = enforce_source_policy(data, LEADS)
         self.assertEqual(data["research_brief"]["claims"][0]["status"], "CONTEXT_ONLY")
+        self.assertTrue(any("Source s1 URL stripped" in n for n in notes))
         self.assertEqual(enforce_source_policy({"research_brief": "x"}, LEADS), [])
+        self.assertEqual(
+            enforce_source_policy({"research_brief": {"sources": 123, "claims": "bad"}}, LEADS),
+            [],
+        )
+
+    def test_stripped_url_emits_redacted_note_while_blank_url_does_not(self):
+        data = package(
+            [
+                {
+                    "id": "s1\x1b[31m-sk-idsecret12345",
+                    "url": "https://evil.example/leak?k=sk-secretvalue12345\x1b[31m",
+                    "source_trust": "primary",
+                },
+                {"id": "s2", "url": "", "source_trust": "primary_or_institutional"},
+                {"id": "s3", "url": "   "},
+            ],
+            [
+                claim(["s1\x1b[31m-sk-idsecret12345"], cid="c1\x1b[2J-sk-claimsecret99"),
+                claim(["s2"], cid="c2"),
+            ],
+        )
+        notes = enforce_source_policy(data, LEADS)
+        url_notes = [n for n in notes if "URL stripped" in n]
+        self.assertEqual(len(url_notes), 1)
+        self.assertIn("URL stripped", url_notes[0])
+        for note in notes:
+            self.assertNotIn("sk-secretvalue12345", note)
+            self.assertNotIn("sk-idsecret12345", note)
+            self.assertNotIn("sk-claimsecret99", note)
+            self.assertNotIn("\x1b", note)
+        self.assertIn("[REDACTED]", url_notes[0])
+        self.assertTrue(any("[REDACTED]" in n and "downgraded" in n for n in notes))
+        self.assertEqual(data["research_brief"]["sources"][0]["url"], "")
+        self.assertEqual(data["research_brief"]["sources"][0]["source_trust"], "unverified")
+        self.assertEqual(data["research_brief"]["sources"][1]["source_trust"], "unverified")
+        self.assertEqual(
+            [c["status"] for c in data["research_brief"]["claims"]],
+            ["NEEDS_VERIFICATION", "NEEDS_VERIFICATION"],
+        )
 
 
 if __name__ == "__main__":
